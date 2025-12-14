@@ -1,0 +1,7 @@
+# ignored folders
+output/
+__pycache__/
+.venv/
+
+# ignored files
+nohup.out
